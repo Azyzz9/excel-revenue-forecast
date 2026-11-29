@@ -1,4 +1,4 @@
-# Project 5 — Driver-Based Revenue Forecast (Online Retail II)
+# Driver-Based Revenue Forecast (Online Retail II)
 
 A 12-month revenue forecast (Dec 2011 – Nov 2012) for a UK online gift retailer, built in Excel from customer-level drivers pulled with SQL. Same business as Project 3 (cohort retention).
 
